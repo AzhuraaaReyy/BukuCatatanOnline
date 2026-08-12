@@ -4,5 +4,9 @@ vendor/
 .env.local
 .phpunit.result.cache
 storage/logs/*.log
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/testing/
+storage/framework/views/*.php
 bootstrap/cache/*.php
 node_modules/
